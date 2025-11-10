@@ -1,0 +1,5 @@
+{
+  "name": "Aether ISP Management Suite",
+  "description": "A comprehensive and modern web application for managing Internet Service Provider operations, including customer management, billing, network monitoring, and human resources. Built with React and Tailwind CSS.",
+  "requestFramePermissions": []
+}
